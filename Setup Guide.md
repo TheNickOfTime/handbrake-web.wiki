@@ -8,9 +8,9 @@ Currently, Docker/Docker Compose are the only officially supported methods of in
 
 You will need a host machine capable of running the Docker Engine:
 
-- Linux (Recommended) - A native & bare-metal installation of a Linux distribution is the project's recommendation.
-- Windows - Ensure you have WSL2 and/or Docker Desktop installed.
-- MacOS - Ensure you have Docker Desktop installed.
+*   Linux (Recommended) - A native & bare-metal installation of a Linux distribution is the project's recommendation.
+*   Windows - Ensure you have WSL2 and/or Docker Desktop installed.
+*   MacOS - Ensure you have Docker Desktop installed.
 
 You may face additional hurdles on Windows and MacOS.
 
@@ -18,12 +18,12 @@ You may face additional hurdles on Windows and MacOS.
 
 You will need to have the following installed/available on your host system:
 
-- Docker
-- Docker Compose
+*   Docker
+*   Docker Compose
 
 Docker has fantastic installation docs that cover a wide variety of OS/Distribution options, check it out [here](https://docs.docker.com/engine/install/). You can also install Docker Desktop, which you can read about [here](https://docs.docker.com/desktop/).
 
-If you have a GPU you wish to use for hardware accelerated encoding, please ensure you have the necessary drivers/tools installed on the host system. For additional information, please see the wiki page for [[Hardware Acceleration]].
+If you have a GPU you wish to use for hardware accelerated encoding, please ensure you have the necessary drivers/tools installed on the host system. For additional information, please see the wiki page for \[\[Hardware Acceleration]].
 
 ### Step 1 - Download/Copy `compose.yaml` Template
 
@@ -86,9 +86,9 @@ volumes:
   - /path/to/your/media:/video
 ```
 
-HandBrake Web expects paths to be mapped to `/data` and `/video` on the server, and `/video` on workers. Please update the left-hand side of these mappings to reflect where you wish to have application data stored. It is _not recommended_ to store this data relative to your compose file.
+HandBrake Web expects paths to be mapped to `/data` and `/video` on the server, and `/video` on workers. Please update the left-hand side of these mappings to reflect where you wish to have application data stored. It is *not recommended* to store this data relative to your compose file.
 
-The same media must be mapped to `/video` across the server and _all_ worker instances. See [here](https://github.com/TheNickOfTime/handbrake-web/wiki/about-volume-mapping) for more information.
+The same media must be mapped to `/video` across the server and *all* worker instances. See [here](https://github.com/TheNickOfTime/handbrake-web/wiki/about-volume-mapping) for more information.
 
 #### `environment` Variables
 
@@ -101,8 +101,8 @@ environment:
 
 In your worker configuration, ensure the following environment variables are properly configured:
 
-- `WORKER_ID` - This must be unique and not used by any other worker connected to your server.
-- `SERVER_URL` & `SERVER_PORT` - If your worker is not on the same host device as your server, you will need to change these to reflect external access. Prefix with `https://` if using TLS/SSL.
+*   `WORKER_ID` - This must be unique and not used by any other worker connected to your server.
+*   `SERVER_URL` & `SERVER_PORT` - If your worker is not on the same host device as your server, you will need to change these to reflect external access. Prefix with `https://` if using TLS/SSL.
 
 ### Step 3 - Start Containers
 
@@ -122,10 +122,10 @@ Please see the wiki page on [Hardware Acceleration](https://github.com/TheNickOf
 
 #### Reverse Proxy
 
-In order to access HandBrake Web via URL, rather than IP, it is recommended to get setup with a **_reverse proxy_**. Some projects that I have used to accomplish this are:
+In order to access HandBrake Web via URL, rather than IP, it is recommended to get setup with a ***reverse proxy***. Some projects that I have used to accomplish this are:
 
-- [NGINX Proxy Manager](https://github.com/NginxProxyManager/nginx-proxy-manager) - Simple, straight-forward setup and configuration.
-- [Traefik](https://github.com/traefik/traefik) - Integrates well with Docker, but has a more complicated initial setup.
+*   [NGINX Proxy Manager](https://github.com/NginxProxyManager/nginx-proxy-manager) - Simple, straight-forward setup and configuration.
+*   [Traefik](https://github.com/traefik/traefik) - Integrates well with Docker, but has a more complicated initial setup.
 
 I've seen others recommend [Caddy](https://caddyserver.com/docs/quick-starts/reverse-proxy), [SWAG](https://github.com/linuxserver/docker-swag), and plain ol' NGINX - but I have not used these methods.
 

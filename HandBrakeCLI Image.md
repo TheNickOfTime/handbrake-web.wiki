@@ -27,12 +27,12 @@ docker run --rm --user 1000:1000 -v ./video:/video ghcr.io/thenickoftime/handbra
 
 This command:
 
-- Runs the container as user `1000:1000`.
-- Maps the relative directory `./video` to `/video` inside the container.
-- Runs HandBrakeCLI with:
-  - `/video/Input/video.mov` specified as the input file.
-  - `/video/Output/video.mkv` specified as the output file.
-  - Uses the built-in preset `H.265 MKV 480p30` as the encoding preset.
+*   Runs the container as user `1000:1000`.
+*   Maps the relative directory `./video` to `/video` inside the container.
+*   Runs HandBrakeCLI with:
+    *   `/video/Input/video.mov` specified as the input file.
+    *   `/video/Output/video.mkv` specified as the output file.
+    *   Uses the built-in preset `H.265 MKV 480p30` as the encoding preset.
 
 ##### Advanced Example
 
@@ -49,8 +49,8 @@ docker run --rm \
 
 In the following example, much is the same as the previous command, but:
 
-- `--device /dev/dri:/dev/dri` passes an Intel GPU device into the container.
-- Uses the built-in preset `H.265 QSV 1080p` as the encoding preset to leverage the GPU device's capabilities.
+*   `--device /dev/dri:/dev/dri` passes an Intel GPU device into the container.
+*   Uses the built-in preset `H.265 QSV 1080p` as the encoding preset to leverage the GPU device's capabilities.
 
 Additionally, formatting is improved with line breaks, as the list of arguments is getting long. Alternatively, with more advanced commands that have numerous arguments, it might be worth writing a script file.
 

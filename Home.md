@@ -4,14 +4,14 @@ Welcome to the HandBrake Web Wiki! This documentation is still under active deve
 
 ### Getting Started
 
-- [[Setup Guide]]
+*   \[\[Setup Guide]]
 
 ### Configuration & Usage
 
-- [[Presets]]
-- [[Hardware Acceleration]]
+*   \[\[Presets]]
+*   \[\[Hardware Acceleration]]
 
 ### Additional Information
 
-- [[About Volume Mapping]]
-- [[HandBrakeCLI Image]]
+*   \[\[About Volume Mapping]]
+*   \[\[HandBrakeCLI Image]]
